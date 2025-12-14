@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coca-Cola | Cool Drink</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* ===== RESET ===== */
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(to right, #b31217, #e52d27);
+            color:#fff;
+        }
+
+        /* ===== NAVBAR ===== */
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 40px;
+            background: rgba(0,0,0,0.3);
+        }
+
+        nav h1{
+            font-size:28px;
+            letter-spacing:2px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:20px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#fff;
+            font-weight:bold;
+        }
+
+        nav ul li a:hover{
+            color:#ffdada;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero{
+            height:90vh;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:0 60px;
+        }
+
+        .hero-text{
+            max-width:500px;
+        }
+
+        .hero-text h2{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            line-height:1.6;
+            margin-bottom:30px;
+        }
+
+        .hero-text button{
+            padding:12px 25px;
+            border:none;
+            border-radius:25px;
+            font-size:16px;
+            font-weight:bold;
+            background:#fff;
+            color:#c40000;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .hero-text button:hover{
+            background:#ffe5e5;
+        }
+
+        .hero-img img{
+            width:300px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float{
+            0%{ transform: translateY(0); }
+            50%{ transform: translateY(-20px); }
+            100%{ transform: translateY(0); }
+        }
+
+        /* ===== FOOTER ===== */
+        footer{
+            text-align:center;
+            padding:15px;
+            background: rgba(0,0,0,0.3);
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h1>Coca-Cola</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Open Happiness</h2>
+            <p>
+                Coca-Cola is the world’s favorite refreshing cool drink.
+                Enjoy the perfect taste, happiness, and refreshment in every sip.
+            </p>
+            <button onclick="showMessage()">Drink Now</button>
+        </div>
+
+        <div class="hero-img">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Coca-Cola_can.png" alt="Coca Cola">
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Coca-Cola | Taste the Feeling
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function showMessage(){
+            alert("Enjoy the refreshing taste of Coca-Cola! 🥤");
+        }
+    </script>
+
+</body>
+</html>
